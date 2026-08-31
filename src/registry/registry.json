@@ -1,0 +1,49 @@
+{
+  "card": {
+    "name": "card",
+    "title": "Card",
+    "description": "Displays a card with header, content, and footer for composable content grouping.",
+    "category": "Data Display",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "cliCommand": "npx uiman add card",
+    "demoName": "CardDemo",
+    "sourceFile": "card.tsx",
+    "demoFile": "card-demo.tsx",
+    "usageFile": "card-demo.tsx"
+  },
+  "alert-dialog": {
+    "name": "alert-dialog",
+    "title": "Alert Dialog",
+    "description": "A modal dialog that interrupts the user with important content and expects a response.",
+    "category": "Overlay",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "class-variance-authority",
+      "lucide-react"
+    ],
+    "cliCommand": "npx uiman add alert-dialog",
+    "demoName": "AlertDialogDemo",
+    "sourceFile": "alert-dialog.tsx",
+    "demoFile": "alert-dialog-demo.tsx",
+    "usageFile": "alert-dialog-demo.tsx"
+  },
+  "badge": {
+    "name": "badge",
+    "title": "Badge",
+    "description": "Displays a badge or pill element.",
+    "category": "Data Display",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "cliCommand": "npx uiman add badge",
+    "demoName": "BadgeDemo",
+    "sourceFile": "badge.tsx",
+    "demoFile": "badge-demo.tsx",
+    "usageFile": "badge-demo.tsx"
+  }
+}
