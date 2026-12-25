@@ -1,18 +1,14 @@
-import { Layers } from "lucide-react"
-
 export function Footer() {
   return (
-    <footer className="border-t border-border bg-background py-8 text-center text-xs text-muted-foreground">
-      <div className="container mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 px-6">
-        <div className="flex items-center gap-2 font-semibold text-foreground">
-          <Layers className="h-4 w-4 text-primary" />
-          <span>uiman</span>
-          <span className="text-muted-foreground font-normal">
-            — Built for modern React & Tailwind CSS
-          </span>
-        </div>
-        <p className="text-muted-foreground">
-          Code belongs to you. Zero runtime lock-in. Fully open source.
+    <footer className="border-t border-border/40 py-6 md:py-0">
+      <div className="container mx-auto flex max-w-screen-2xl flex-col items-center justify-between gap-4 px-4 sm:px-8 md:h-16 md:flex-row">
+        <p className="text-balance text-center text-xs leading-loose text-muted-foreground md:text-left">
+          Built with <span className="font-medium text-foreground">React</span> &{" "}
+          <span className="font-medium text-foreground">Tailwind CSS</span>. The
+          source code is copy-pasteable and yours to own.
+        </p>
+        <p className="text-xs text-muted-foreground">
+          uiman component registry
         </p>
       </div>
     </footer>

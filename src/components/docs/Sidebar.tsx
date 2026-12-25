@@ -2,11 +2,15 @@ import { cn } from "@/lib/utils"
 import { getAllRegistryItems } from "@/registry"
 import {
   BookOpen,
+  ChevronRight,
   Layers,
+  MessageCircle,
+  Paperclip,
+  Ratio,
   ShieldAlert,
-  Sparkles,
   Tag,
   Terminal,
+  UserCircle,
   Box,
   type LucideIcon,
 } from "lucide-react"
@@ -15,7 +19,6 @@ interface SidebarItem {
   id: string
   label: string
   icon: LucideIcon
-  badge?: string
 }
 
 interface SidebarSection {
@@ -28,17 +31,20 @@ interface SidebarProps {
   setCurrentView: (view: string) => void
 }
 
-// Map components or fallback to clean Box icon
 const iconMap: Record<string, LucideIcon> = {
   card: Layers,
   "alert-dialog": ShieldAlert,
+  "aspect-ratio": Ratio,
+  attachment: Paperclip,
+  avatar: UserCircle,
   badge: Tag,
+  breadcrumb: ChevronRight,
+  bubble: MessageCircle,
 }
 
 export function Sidebar({ currentView, setCurrentView }: SidebarProps) {
   const registryItems = getAllRegistryItems()
 
-  // Dynamically group components by category
   const categoryGroups: Record<string, SidebarItem[]> = {}
 
   registryItems.forEach((item) => {
@@ -65,22 +71,22 @@ export function Sidebar({ currentView, setCurrentView }: SidebarProps) {
     {
       title: "Getting Started",
       items: [
-        { id: "docs", label: "Installation & Setup", icon: BookOpen },
-        { id: "cli", label: "CLI & Code Ownership", icon: Terminal },
+        { id: "docs", label: "Installation", icon: BookOpen },
+        { id: "cli", label: "CLI", icon: Terminal },
       ],
     },
     ...dynamicSections,
   ]
 
   return (
-    <aside className="w-full md:w-64 shrink-0 border-r border-border/80 bg-background/50 p-6 md:min-h-[calc(100vh-3.5rem)]">
-      <div className="flex flex-col space-y-6">
+    <aside className="w-full md:w-56 lg:w-60 shrink-0 border-b md:border-b-0 md:border-r border-border/40 py-6 md:pr-6 md:min-h-[calc(100vh-3.5rem)]">
+      <div className="flex flex-col space-y-5">
         {sections.map((section, idx) => (
-          <div key={idx} className="flex flex-col space-y-2">
-            <h4 className="px-2 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+          <div key={idx} className="flex flex-col space-y-1">
+            <h4 className="px-2 py-1 text-sm font-semibold tracking-tight text-foreground">
               {section.title}
             </h4>
-            <div className="flex flex-col space-y-1">
+            <div className="grid grid-flow-row auto-rows-max text-sm gap-0.5">
               {section.items.map((item) => {
                 const Icon = item.icon
                 const isActive = currentView === item.id
@@ -89,44 +95,20 @@ export function Sidebar({ currentView, setCurrentView }: SidebarProps) {
                     key={item.id}
                     onClick={() => setCurrentView(item.id)}
                     className={cn(
-                      "flex items-center justify-between rounded-lg px-3 py-2 text-sm font-medium transition-all duration-150 cursor-pointer",
+                      "group flex w-full items-center gap-2 rounded-md px-2 py-1.5 text-left transition-colors cursor-pointer",
                       isActive
-                        ? "bg-primary text-primary-foreground font-semibold shadow-xs"
-                        : "text-muted-foreground hover:bg-muted hover:text-foreground"
+                        ? "bg-muted font-medium text-foreground"
+                        : "text-muted-foreground hover:bg-muted/50 hover:text-foreground"
                     )}
                   >
-                    <div className="flex items-center gap-2.5">
-                      <Icon className="h-4 w-4" />
-                      <span>{item.label}</span>
-                    </div>
-                    {item.badge && (
-                      <span
-                        className={cn(
-                          "rounded-full px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider",
-                          isActive
-                            ? "bg-primary-foreground text-primary"
-                            : "bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20"
-                        )}
-                      >
-                        {item.badge}
-                      </span>
-                    )}
+                    <Icon className="h-3.5 w-3.5 shrink-0 opacity-70" />
+                    <span>{item.label}</span>
                   </button>
                 )
               })}
             </div>
           </div>
         ))}
-
-        <div className="rounded-xl border border-primary/20 bg-primary/5 p-4 mt-6">
-          <div className="flex items-center gap-2 text-primary font-semibold text-xs mb-1">
-            <Sparkles className="h-4 w-4" />
-            <span>Rock Solid Architecture</span>
-          </div>
-          <p className="text-xs text-muted-foreground leading-relaxed">
-            Copy components straight into your code base. You control all styles, props, and primitives.
-          </p>
-        </div>
       </div>
     </aside>
   )

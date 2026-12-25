@@ -118,17 +118,30 @@ const AlertDialogContent = React.forwardRef<
   const { open, setOpen } = useAlertDialog()
 
   React.useEffect(() => {
+    if (!open) return
+
     const handleKeyDown = (event: KeyboardEvent) => {
-      if (event.key === "Escape" && open) {
+      if (event.key === "Escape") {
         setOpen(false)
       }
     }
-    if (open) {
-      document.body.style.overflow = "hidden"
-      window.addEventListener("keydown", handleKeyDown)
+
+    const previousOverflow = document.body.style.overflow
+    const previousPaddingRight = document.body.style.paddingRight
+    const scrollbarWidth = window.innerWidth - document.documentElement.clientWidth
+
+    document.body.style.overflow = "hidden"
+    if (scrollbarWidth > 0) {
+      const computedPaddingRight = parseFloat(
+        window.getComputedStyle(document.body).paddingRight || "0"
+      )
+      document.body.style.paddingRight = `${computedPaddingRight + scrollbarWidth}px`
     }
+    window.addEventListener("keydown", handleKeyDown)
+
     return () => {
-      document.body.style.overflow = "unset"
+      document.body.style.overflow = previousOverflow
+      document.body.style.paddingRight = previousPaddingRight
       window.removeEventListener("keydown", handleKeyDown)
     }
   }, [open, setOpen])
@@ -138,17 +151,19 @@ const AlertDialogContent = React.forwardRef<
   return (
     <AlertDialogPortal>
       <AlertDialogOverlay />
-      <div
-        ref={ref}
-        role="alertdialog"
-        aria-modal="true"
-        className={cn(
-          "fixed left-[50%] top-[50%] z-50 grid w-full max-w-lg translate-x-[-50%] translate-y-[-50%] gap-4 border bg-background p-6 shadow-lg duration-200 animate-content-show sm:rounded-lg md:w-full",
-          className
-        )}
-        {...props}
-      >
-        {children}
+      <div className="fixed inset-0 z-50 flex items-center justify-center p-4 pointer-events-none">
+        <div
+          ref={ref}
+          role="alertdialog"
+          aria-modal="true"
+          className={cn(
+            "pointer-events-auto relative grid w-full max-w-lg gap-4 border bg-background p-6 shadow-lg animate-content-show sm:rounded-lg",
+            className
+          )}
+          {...props}
+        >
+          {children}
+        </div>
       </div>
     </AlertDialogPortal>
   )

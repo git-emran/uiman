@@ -1,4 +1,5 @@
 import { CopyButton } from "@/components/showcase/CopyButton"
+import { CodeBlock } from "@/components/showcase/CodeBlock"
 import { Terminal, FileCode, Layers } from "lucide-react"
 
 export function DocsPage() {
@@ -28,7 +29,7 @@ export function cn(...inputs: ClassValue[]) {
   .dark {
     --background: 240 10% 3.9%;
     --foreground: 0 0% 98%;
-    --card: 240 10% 5%;
+    --card: 240 10% 3.9%;
     --card-foreground: 0 0% 98%;
     --primary: 0 0% 98%;
     --primary-foreground: 240 5.9% 10%;
@@ -39,92 +40,121 @@ export function cn(...inputs: ClassValue[]) {
 }`
 
   return (
-    <div className="flex flex-col gap-10 max-w-4xl py-6">
-      <div className="flex flex-col gap-2 border-b border-border pb-6">
-        <h1 className="text-3xl font-extrabold tracking-tight sm:text-4xl">
-          Installation & Architecture Guide
+    <div className="flex flex-col gap-8 max-w-3xl py-6">
+      <div className="flex flex-col gap-2">
+        <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">
+          Installation
         </h1>
-        <p className="text-muted-foreground">
-          How to integrate <span className="font-semibold text-foreground">uiman</span> components into any React project.
+        <p className="text-base text-muted-foreground">
+          How to install dependencies and structure your app for{" "}
+          <span className="font-medium text-foreground">uiman</span> components.
         </p>
       </div>
 
-      {/* Step 1: Install Dependencies */}
-      <section className="flex flex-col gap-4">
-        <div className="flex items-center gap-3">
-          <div className="flex h-7 w-7 items-center justify-center rounded-full bg-primary text-primary-foreground font-bold text-xs">
+      <div className="relative ml-3 border-l border-border pl-8 space-y-10">
+        {/* Step 1 */}
+        <section className="relative flex flex-col gap-3">
+          <span className="absolute -left-[45px] flex h-6 w-6 items-center justify-center rounded-full border border-border bg-muted text-xs font-semibold text-foreground">
             1
+          </span>
+          <h2 className="text-lg font-semibold tracking-tight">
+            Install dependencies
+          </h2>
+          <p className="text-sm text-muted-foreground leading-relaxed">
+            Install{" "}
+            <code className="font-mono text-xs bg-muted px-1.5 py-0.5 rounded">
+              clsx
+            </code>
+            ,{" "}
+            <code className="font-mono text-xs bg-muted px-1.5 py-0.5 rounded">
+              tailwind-merge
+            </code>
+            , and{" "}
+            <code className="font-mono text-xs bg-muted px-1.5 py-0.5 rounded">
+              class-variance-authority
+            </code>{" "}
+            to handle dynamic class merging and variants.
+          </p>
+          <div className="flex items-center justify-between rounded-lg border border-border bg-zinc-950 px-4 py-3 font-mono text-xs text-zinc-100">
+            <span>
+              npm install clsx tailwind-merge class-variance-authority lucide-react
+            </span>
+            <CopyButton value="npm install clsx tailwind-merge class-variance-authority lucide-react" />
           </div>
-          <h2 className="text-xl font-bold">Install Core Dependencies</h2>
-        </div>
-        <p className="text-sm text-muted-foreground leading-relaxed">
-          Install <code className="font-mono text-xs bg-muted px-1.5 py-0.5 rounded">clsx</code>, <code className="font-mono text-xs bg-muted px-1.5 py-0.5 rounded">tailwind-merge</code>, and <code className="font-mono text-xs bg-muted px-1.5 py-0.5 rounded">class-variance-authority</code> to handle dynamic class merging.
-        </p>
-        <div className="flex items-center justify-between rounded-xl border border-border bg-zinc-950 p-4 font-mono text-xs text-zinc-100">
-          <span>npm install clsx tailwind-merge class-variance-authority lucide-react</span>
-          <CopyButton value="npm install clsx tailwind-merge class-variance-authority lucide-react" />
-        </div>
-      </section>
+        </section>
 
-      {/* Step 2: Utility Helper */}
-      <section className="flex flex-col gap-4">
-        <div className="flex items-center gap-3">
-          <div className="flex h-7 w-7 items-center justify-center rounded-full bg-primary text-primary-foreground font-bold text-xs">
+        {/* Step 2 */}
+        <section className="relative flex flex-col gap-3">
+          <span className="absolute -left-[45px] flex h-6 w-6 items-center justify-center rounded-full border border-border bg-muted text-xs font-semibold text-foreground">
             2
+          </span>
+          <h2 className="text-lg font-semibold tracking-tight">
+            Add a cn helper
+          </h2>
+          <p className="text-sm text-muted-foreground leading-relaxed">
+            Create{" "}
+            <code className="font-mono text-xs bg-muted px-1.5 py-0.5 rounded">
+              src/lib/utils.ts
+            </code>{" "}
+            to cleanly merge Tailwind CSS classes.
+          </p>
+          <div className="overflow-hidden rounded-lg border border-border bg-zinc-950">
+            <div className="flex items-center justify-between border-b border-zinc-800 px-4 py-2 text-xs text-zinc-400">
+              <span className="flex items-center gap-1.5 font-mono">
+                <FileCode className="h-3.5 w-3.5" /> src/lib/utils.ts
+              </span>
+              <CopyButton value={utilsCode} />
+            </div>
+            <CodeBlock code={utilsCode} />
           </div>
-          <h2 className="text-xl font-bold">Add Utility Helper (`src/lib/utils.ts`)</h2>
-        </div>
-        <p className="text-sm text-muted-foreground leading-relaxed">
-          Create the <code className="font-mono text-xs bg-muted px-1.5 py-0.5 rounded">cn</code> helper function to cleanly merge Tailwind CSS classes.
-        </p>
-        <div className="relative rounded-xl border border-border bg-zinc-950 p-4 font-mono text-xs text-zinc-100 overflow-x-auto">
-          <div className="flex items-center justify-between pb-3 border-b border-zinc-800 text-zinc-400 mb-3">
-            <span className="flex items-center gap-1.5"><FileCode className="h-4 w-4" /> src/lib/utils.ts</span>
-            <CopyButton value={utilsCode} />
-          </div>
-          <pre><code>{utilsCode}</code></pre>
-        </div>
-      </section>
+        </section>
 
-      {/* Step 3: CSS Variables Theme Setup */}
-      <section className="flex flex-col gap-4">
-        <div className="flex items-center gap-3">
-          <div className="flex h-7 w-7 items-center justify-center rounded-full bg-primary text-primary-foreground font-bold text-xs">
+        {/* Step 3 */}
+        <section className="relative flex flex-col gap-3">
+          <span className="absolute -left-[45px] flex h-6 w-6 items-center justify-center rounded-full border border-border bg-muted text-xs font-semibold text-foreground">
             3
+          </span>
+          <h2 className="text-lg font-semibold tracking-tight">
+            Configure CSS variables
+          </h2>
+          <p className="text-sm text-muted-foreground leading-relaxed">
+            Add the base theme tokens to your global stylesheet.
+          </p>
+          <div className="overflow-hidden rounded-lg border border-border bg-zinc-950">
+            <div className="flex items-center justify-between border-b border-zinc-800 px-4 py-2 text-xs text-zinc-400">
+              <span className="flex items-center gap-1.5 font-mono">
+                <Layers className="h-3.5 w-3.5" /> src/index.css
+              </span>
+              <CopyButton value={cssVariablesCode} />
+            </div>
+            <CodeBlock code={cssVariablesCode} />
           </div>
-          <h2 className="text-xl font-bold">Configure CSS Variables (`src/index.css`)</h2>
-        </div>
-        <p className="text-sm text-muted-foreground leading-relaxed">
-          Add the base theme design tokens to your global CSS stylesheet.
-        </p>
-        <div className="relative rounded-xl border border-border bg-zinc-950 p-4 font-mono text-xs text-zinc-100 overflow-x-auto max-h-[350px]">
-          <div className="flex items-center justify-between pb-3 border-b border-zinc-800 text-zinc-400 mb-3">
-            <span className="flex items-center gap-1.5"><Layers className="h-4 w-4" /> src/index.css</span>
-            <CopyButton value={cssVariablesCode} />
-          </div>
-          <pre><code>{cssVariablesCode}</code></pre>
-        </div>
-      </section>
+        </section>
 
-      {/* Step 4: Add Component */}
-      <section className="flex flex-col gap-4">
-        <div className="flex items-center gap-3">
-          <div className="flex h-7 w-7 items-center justify-center rounded-full bg-primary text-primary-foreground font-bold text-xs">
+        {/* Step 4 */}
+        <section className="relative flex flex-col gap-3">
+          <span className="absolute -left-[45px] flex h-6 w-6 items-center justify-center rounded-full border border-border bg-muted text-xs font-semibold text-foreground">
             4
+          </span>
+          <h2 className="text-lg font-semibold tracking-tight">
+            Add components
+          </h2>
+          <p className="text-sm text-muted-foreground leading-relaxed">
+            Copy any component into{" "}
+            <code className="font-mono text-xs bg-muted px-1.5 py-0.5 rounded">
+              src/components/ui/
+            </code>{" "}
+            or run the CLI:
+          </p>
+          <div className="flex items-center justify-between rounded-lg border border-border bg-zinc-950 px-4 py-3 font-mono text-xs text-zinc-100">
+            <div className="flex items-center gap-2">
+              <Terminal className="h-4 w-4 text-zinc-400" />
+              <span>npx uiman add card</span>
+            </div>
+            <CopyButton value="npx uiman add card" />
           </div>
-          <h2 className="text-xl font-bold">Add Components To Your Project</h2>
-        </div>
-        <p className="text-sm text-muted-foreground leading-relaxed">
-          You can now copy any component from our registry directly into your <code className="font-mono text-xs bg-muted px-1.5 py-0.5 rounded">src/components/ui/</code> directory or run the CLI add command:
-        </p>
-        <div className="flex items-center justify-between rounded-xl border border-border bg-zinc-950 p-4 font-mono text-xs text-zinc-100">
-          <div className="flex items-center gap-2">
-            <Terminal className="h-4 w-4 text-primary" />
-            <span>npx uiman add card</span>
-          </div>
-          <CopyButton value="npx uiman add card" />
-        </div>
-      </section>
+        </section>
+      </div>
     </div>
   )
 }

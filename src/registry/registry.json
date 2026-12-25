@@ -31,19 +31,100 @@
     "demoFile": "alert-dialog-demo.tsx",
     "usageFile": "alert-dialog-demo.tsx"
   },
-  "badge": {
-    "name": "badge",
-    "title": "Badge",
-    "description": "Displays a badge or pill element.",
-    "category": "Data Display",
+  "aspect-ratio": {
+    "name": "aspect-ratio",
+    "title": "Aspect Ratio",
+    "description": "Displays content within a desired width-to-height ratio without layout shift.",
+    "category": "Layout",
     "dependencies": [
       "clsx",
       "tailwind-merge"
+    ],
+    "cliCommand": "npx uiman add aspect-ratio",
+    "demoName": "AspectRatioDemo",
+    "sourceFile": "aspect-ratio.tsx",
+    "demoFile": "aspect-ratio-demo.tsx",
+    "usageFile": "aspect-ratio-demo.tsx"
+  },
+  "attachment": {
+    "name": "attachment",
+    "title": "Attachment",
+    "description": "Displays file and media attachments in grid, inline, or list layouts with previews and removal actions.",
+    "category": "Data Display",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "class-variance-authority",
+      "lucide-react"
+    ],
+    "cliCommand": "npx uiman add attachment",
+    "demoName": "AttachmentDemo",
+    "sourceFile": "attachment.tsx",
+    "demoFile": "attachment-demo.tsx",
+    "usageFile": "attachment-demo.tsx"
+  },
+  "avatar": {
+    "name": "avatar",
+    "title": "Avatar",
+    "description": "An image element with automatic fallback initials, status badges, and overlapping group support.",
+    "category": "Data Display",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "class-variance-authority"
+    ],
+    "cliCommand": "npx uiman add avatar",
+    "demoName": "AvatarDemo",
+    "sourceFile": "avatar.tsx",
+    "demoFile": "avatar-demo.tsx",
+    "usageFile": "avatar-demo.tsx"
+  },
+  "badge": {
+    "name": "badge",
+    "title": "Badge",
+    "description": "Displays a badge, status pill, or count indicator with multiple semantic variants and sizes.",
+    "category": "Data Display",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "class-variance-authority"
     ],
     "cliCommand": "npx uiman add badge",
     "demoName": "BadgeDemo",
     "sourceFile": "badge.tsx",
     "demoFile": "badge-demo.tsx",
     "usageFile": "badge-demo.tsx"
+  },
+  "breadcrumb": {
+    "name": "breadcrumb",
+    "title": "Breadcrumb",
+    "description": "Displays the path to the current resource using a hierarchy of links and separators.",
+    "category": "Navigation",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "lucide-react"
+    ],
+    "cliCommand": "npx uiman add breadcrumb",
+    "demoName": "BreadcrumbDemo",
+    "sourceFile": "breadcrumb.tsx",
+    "demoFile": "breadcrumb-demo.tsx",
+    "usageFile": "breadcrumb-demo.tsx"
+  },
+  "bubble": {
+    "name": "bubble",
+    "title": "Bubble",
+    "description": "Composable chat and AI message bubble with avatar, header, typing indicator, and footer actions.",
+    "category": "Data Display",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "class-variance-authority"
+    ],
+    "cliCommand": "npx uiman add bubble",
+    "demoName": "BubbleDemo",
+    "sourceFile": "bubble.tsx",
+    "demoFile": "bubble-demo.tsx",
+    "usageFile": "bubble-demo.tsx"
   }
 }
