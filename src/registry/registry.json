@@ -126,5 +126,180 @@
     "sourceFile": "bubble.tsx",
     "demoFile": "bubble-demo.tsx",
     "usageFile": "bubble-demo.tsx"
+  },
+  "carousel": {
+    "name": "carousel",
+    "title": "Carousel",
+    "description": "A responsive, keyboard-accessible carousel with scroll-snap, loop support, and pagination dots.",
+    "category": "Data Display",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "lucide-react"
+    ],
+    "cliCommand": "npx uiman add carousel",
+    "demoName": "CarouselDemo",
+    "sourceFile": "carousel.tsx",
+    "demoFile": "carousel-demo.tsx",
+    "usageFile": "carousel-demo.tsx"
+  },
+  "chart": {
+    "name": "chart",
+    "title": "Chart",
+    "description": "Lightweight composable bar and area/line charts with interactive tooltips and legend support.",
+    "category": "Data Display",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "cliCommand": "npx uiman add chart",
+    "demoName": "ChartDemo",
+    "sourceFile": "chart.tsx",
+    "demoFile": "chart-demo.tsx",
+    "usageFile": "chart-demo.tsx"
+  },
+  "checkbox": {
+    "name": "checkbox",
+    "title": "Checkbox",
+    "description": "An accessible checkbox control supporting checked, unchecked, and indeterminate states.",
+    "category": "Form",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "class-variance-authority",
+      "lucide-react"
+    ],
+    "cliCommand": "npx uiman add checkbox",
+    "demoName": "CheckboxDemo",
+    "sourceFile": "checkbox.tsx",
+    "demoFile": "checkbox-demo.tsx",
+    "usageFile": "checkbox-demo.tsx"
+  },
+  "code-block": {
+    "name": "code-block",
+    "title": "Code Block",
+    "description": "Displays syntax-highlighted code snippets with optional line numbers, highlighted lines, and copy button.",
+    "category": "Data Display",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "lucide-react"
+    ],
+    "cliCommand": "npx uiman add code-block",
+    "demoName": "CodeBlockDemo",
+    "sourceFile": "code-block.tsx",
+    "demoFile": "code-block-demo.tsx",
+    "usageFile": "code-block-demo.tsx"
+  },
+  "collapsible": {
+    "name": "collapsible",
+    "title": "Collapsible",
+    "description": "An interactive component that expands and collapses a panel with smooth height transitions.",
+    "category": "Layout",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "cliCommand": "npx uiman add collapsible",
+    "demoName": "CollapsibleDemo",
+    "sourceFile": "collapsible.tsx",
+    "demoFile": "collapsible-demo.tsx",
+    "usageFile": "collapsible-demo.tsx"
+  },
+  "combobox": {
+    "name": "combobox",
+    "title": "Combobox",
+    "description": "Autocomplete input and command palette dropdown with search filtering and keyboard navigation.",
+    "category": "Form",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "lucide-react"
+    ],
+    "cliCommand": "npx uiman add combobox",
+    "demoName": "ComboboxDemo",
+    "sourceFile": "combobox.tsx",
+    "demoFile": "combobox-demo.tsx",
+    "usageFile": "combobox-demo.tsx"
+  },
+  "command": {
+    "name": "command",
+    "title": "Command",
+    "description": "Fast, composable command menu and Cmd+K palette with instant filtering and keyboard navigation.",
+    "category": "Navigation",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "lucide-react"
+    ],
+    "cliCommand": "npx uiman add command",
+    "demoName": "CommandDemo",
+    "sourceFile": "command.tsx",
+    "demoFile": "command-demo.tsx",
+    "usageFile": "command-demo.tsx"
+  },
+  "context-menu": {
+    "name": "context-menu",
+    "title": "Context Menu",
+    "description": "Displays a pointer-positioned menu on right-click with submenus, checkboxes, and radio groups.",
+    "category": "Overlay",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "lucide-react"
+    ],
+    "cliCommand": "npx uiman add context-menu",
+    "demoName": "ContextMenuDemo",
+    "sourceFile": "context-menu.tsx",
+    "demoFile": "context-menu-demo.tsx",
+    "usageFile": "context-menu-demo.tsx"
+  },
+  "data-table": {
+    "name": "data-table",
+    "title": "Data Table",
+    "description": "Typed, zero-dependency data table with sorting, filtering, row selection, column toggles, and pagination.",
+    "category": "Data Display",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "lucide-react"
+    ],
+    "cliCommand": "npx uiman add data-table",
+    "demoName": "DataTableDemo",
+    "sourceFile": "data-table.tsx",
+    "demoFile": "data-table-demo.tsx",
+    "usageFile": "data-table-demo.tsx"
+  },
+  "date-picker": {
+    "name": "date-picker",
+    "title": "Date Picker",
+    "description": "Accessible single and range date picker with month navigation, Today quick jump, and disabled date support.",
+    "category": "Form",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "lucide-react"
+    ],
+    "cliCommand": "npx uiman add date-picker",
+    "demoName": "DatePickerDemo",
+    "sourceFile": "date-picker.tsx",
+    "demoFile": "date-picker-demo.tsx",
+    "usageFile": "date-picker-demo.tsx"
+  },
+  "dialog": {
+    "name": "dialog",
+    "title": "Dialog",
+    "description": "A modal window overlaid on the primary view for focused tasks, forms, and confirmations.",
+    "category": "Overlay",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "lucide-react"
+    ],
+    "cliCommand": "npx uiman add dialog",
+    "demoName": "DialogDemo",
+    "sourceFile": "dialog.tsx",
+    "demoFile": "dialog-demo.tsx",
+    "usageFile": "dialog-demo.tsx"
   }
 }

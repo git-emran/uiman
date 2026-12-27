@@ -55,6 +55,70 @@ const COMPONENT_ANATOMY: Record<string, Array<{ tag: string; desc: string }>> = 
     { tag: "<BubbleContent />", desc: "Styled message surface with built-in animated typing indicator." },
     { tag: "<BubbleFooter />", desc: "Action bar slot for copy, feedback, or regenerate controls." },
   ],
+  carousel: [
+    { tag: "<Carousel />", desc: "Root region managing slide state, keyboard navigation, and optional autoplay." },
+    { tag: "<CarouselContent />", desc: "Scroll-snap viewport and flex track container." },
+    { tag: "<CarouselItem />", desc: "Individual slide wrapper supporting full or fractional basis widths." },
+    { tag: "<CarouselPrevious /> / <CarouselNext />", desc: "Accessible navigation buttons aligned to horizontal or vertical orientation." },
+    { tag: "<CarouselDots />", desc: "Interactive pagination dot indicators for direct slide jumping." },
+  ],
+  chart: [
+    { tag: "<ChartContainer />", desc: "Responsive wrapper injecting CSS color variables from your ChartConfig." },
+    { tag: "<BarChart />", desc: "SVG grouped or single bar chart with grid lines and hover tooltips." },
+    { tag: "<LineChart />", desc: "SVG line/area chart with crosshair, data points, and hover tooltips." },
+    { tag: "<ChartLegend />", desc: "Color-coded series legend derived automatically from ChartConfig." },
+  ],
+  checkbox: [
+    { tag: "<Checkbox />", desc: "Accessible button[role='checkbox'] supporting checked, unchecked, and indeterminate states with optional native form input." },
+  ],
+  "code-block": [
+    { tag: "<CodeBlock />", desc: "Root code viewer with built-in syntax highlighting, line numbers, and line highlights." },
+    { tag: "<CodeBlockHeader />", desc: "Header bar displaying filename, language badge, and copy button." },
+    { tag: "<CodeBlockContent />", desc: "Scrollable code viewport rendering tokenized lines." },
+    { tag: "<CodeBlockCopyButton />", desc: "Clipboard copy button with visual confirmation state." },
+  ],
+  collapsible: [
+    { tag: "<Collapsible />", desc: "Context provider managing controlled or uncontrolled open/closed state." },
+    { tag: "<CollapsibleTrigger />", desc: "Accessible toggle button with aria-expanded and optional asChild composition." },
+    { tag: "<CollapsibleContent />", desc: "Animated collapsible panel using smooth CSS grid-row transitions." },
+  ],
+  combobox: [
+    { tag: "<Combobox />", desc: "Root state provider managing open state, selected value, and search filtering." },
+    { tag: "<ComboboxTrigger />", desc: "Accessible combobox button displaying <ComboboxValue />." },
+    { tag: "<ComboboxContent />", desc: "Floating popover with keyboard ArrowUp/ArrowDown/Enter navigation." },
+    { tag: "<ComboboxInput />", desc: "Search input inside the popover for filtering options." },
+    { tag: "<ComboboxItem />", desc: "Selectable option item with active highlight and check indicator." },
+  ],
+  command: [
+    { tag: "<Command />", desc: "Root command palette managing search, item registration, and keyboard navigation." },
+    { tag: "<CommandDialog />", desc: "Modal portal wrapper for Cmd+K / Ctrl+K command palettes." },
+    { tag: "<CommandInput />", desc: "Search input bound to the command filter state." },
+    { tag: "<CommandGroup />", desc: "Sectioned group that automatically hides when all child items are filtered out." },
+    { tag: "<CommandItem />", desc: "Selectable action item supporting keywords, disabled state, and shortcuts." },
+  ],
+  "context-menu": [
+    { tag: "<ContextMenu />", desc: "Context provider managing pointer coordinates and dismissal." },
+    { tag: "<ContextMenuTrigger />", desc: "Target region that opens the menu on right-click (onContextMenu)." },
+    { tag: "<ContextMenuContent />", desc: "Viewport-clamped portal menu supporting nested submenus." },
+    { tag: "<ContextMenuCheckboxItem /> / <ContextMenuRadioItem />", desc: "Stateful toggle and radio selection menu items." },
+    { tag: "<ContextMenuSub />", desc: "Hover and click-accessible nested submenu container." },
+  ],
+  "data-table": [
+    { tag: "<DataTable />", desc: "Full-featured table with search, sorting, row selection, column visibility, and pagination." },
+    { tag: "<Table /> / <TableHeader /> / <TableBody />", desc: "Composable semantic HTML table primitives styled with design tokens." },
+    { tag: "<TableRow /> / <TableHead /> / <TableCell />", desc: "Row, header cell, and data cell wrappers with hover and selection states." },
+  ],
+  "date-picker": [
+    { tag: "<DatePicker />", desc: "Single-date popover picker with clear button and formatted trigger." },
+    { tag: "<DateRangePicker />", desc: "Start-to-end date range picker with hover preview highlighting." },
+    { tag: "<DatePickerCalendar />", desc: "Standalone month calendar grid with Today quick-jump." },
+  ],
+  dialog: [
+    { tag: "<Dialog />", desc: "Root context provider managing modal open/closed state." },
+    { tag: "<DialogTrigger /> / <DialogClose />", desc: "Trigger and close buttons with optional asChild composition." },
+    { tag: "<DialogContent />", desc: "Portal modal with backdrop overlay, Escape key handling, and close button." },
+    { tag: "<DialogHeader /> / <DialogFooter />", desc: "Structured layout slots for titles, descriptions, and actions." },
+  ],
 }
 
 export function ComponentDetailPage({ componentName }: ComponentDetailPageProps) {

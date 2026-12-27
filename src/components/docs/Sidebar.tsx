@@ -1,13 +1,24 @@
 import { cn } from "@/lib/utils"
 import { getAllRegistryItems } from "@/registry"
 import {
+  AppWindow,
+  BarChart3,
   BookOpen,
+  CalendarDays,
+  CheckSquare,
   ChevronRight,
+  ChevronsUpDown,
+  Code2,
+  Command as CommandIcon,
+  GalleryHorizontalEnd,
   Layers,
+  ListFilter,
   MessageCircle,
+  MousePointerClick,
   Paperclip,
   Ratio,
   ShieldAlert,
+  Table2,
   Tag,
   Terminal,
   UserCircle,
@@ -40,6 +51,17 @@ const iconMap: Record<string, LucideIcon> = {
   badge: Tag,
   breadcrumb: ChevronRight,
   bubble: MessageCircle,
+  carousel: GalleryHorizontalEnd,
+  chart: BarChart3,
+  checkbox: CheckSquare,
+  "code-block": Code2,
+  collapsible: ChevronsUpDown,
+  combobox: ListFilter,
+  command: CommandIcon,
+  "context-menu": MousePointerClick,
+  "data-table": Table2,
+  "date-picker": CalendarDays,
+  dialog: AppWindow,
 }
 
 export function Sidebar({ currentView, setCurrentView }: SidebarProps) {
