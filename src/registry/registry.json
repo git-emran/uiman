@@ -301,5 +301,522 @@
     "sourceFile": "dialog.tsx",
     "demoFile": "dialog-demo.tsx",
     "usageFile": "dialog-demo.tsx"
+  },
+  "direction": {
+    "name": "direction",
+    "title": "Direction",
+    "description": "Provides LTR and RTL reading direction context and wrapper for adaptive layouts.",
+    "category": "Layout",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "cliCommand": "npx uiman add direction",
+    "demoName": "DirectionDemo",
+    "sourceFile": "direction.tsx",
+    "demoFile": "direction-demo.tsx",
+    "usageFile": "direction-demo.tsx"
+  },
+  "drawer": {
+    "name": "drawer",
+    "title": "Drawer",
+    "description": "A slide-over panel or bottom sheet that overlays the screen from any edge.",
+    "category": "Overlay",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "lucide-react"
+    ],
+    "cliCommand": "npx uiman add drawer",
+    "demoName": "DrawerDemo",
+    "sourceFile": "drawer.tsx",
+    "demoFile": "drawer-demo.tsx",
+    "usageFile": "drawer-demo.tsx"
+  },
+  "dropdown-menu": {
+    "name": "dropdown-menu",
+    "title": "Dropdown Menu",
+    "description": "Displays a trigger-anchored menu of actions, submenus, checkboxes, and radio options.",
+    "category": "Overlay",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "lucide-react"
+    ],
+    "cliCommand": "npx uiman add dropdown-menu",
+    "demoName": "DropdownMenuDemo",
+    "sourceFile": "dropdown-menu.tsx",
+    "demoFile": "dropdown-menu-demo.tsx",
+    "usageFile": "dropdown-menu-demo.tsx"
+  },
+  "empty": {
+    "name": "empty",
+    "title": "Empty",
+    "description": "Displays a composable empty state with media, title, description, and action slots.",
+    "category": "Data Display",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "class-variance-authority"
+    ],
+    "cliCommand": "npx uiman add empty",
+    "demoName": "EmptyDemo",
+    "sourceFile": "empty.tsx",
+    "demoFile": "empty-demo.tsx",
+    "usageFile": "empty-demo.tsx"
+  },
+  "field": {
+    "name": "field",
+    "title": "Field",
+    "description": "Composable form field primitives combining labels, descriptions, validation errors, and fieldsets.",
+    "category": "Form",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "class-variance-authority"
+    ],
+    "cliCommand": "npx uiman add field",
+    "demoName": "FieldDemo",
+    "sourceFile": "field.tsx",
+    "demoFile": "field-demo.tsx",
+    "usageFile": "field-demo.tsx"
+  },
+  "hover-card": {
+    "name": "hover-card",
+    "title": "Hover Card",
+    "description": "Displays rich preview content in a floating card when hovering or focusing on a trigger.",
+    "category": "Overlay",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "cliCommand": "npx uiman add hover-card",
+    "demoName": "HoverCardDemo",
+    "sourceFile": "hover-card.tsx",
+    "demoFile": "hover-card-demo.tsx",
+    "usageFile": "hover-card-demo.tsx"
+  },
+  "input": {
+    "name": "input",
+    "title": "Input",
+    "description": "Displays a form input field with consistent focus, disabled, file, and invalid states.",
+    "category": "Form",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "cliCommand": "npx uiman add input",
+    "demoName": "InputDemo",
+    "sourceFile": "input.tsx",
+    "demoFile": "input-demo.tsx",
+    "usageFile": "input-demo.tsx"
+  },
+  "input-group": {
+    "name": "input-group",
+    "title": "Input Group",
+    "description": "Composable input wrapper for inline or block addons, icons, prefixes, suffixes, and action buttons.",
+    "category": "Form",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "class-variance-authority"
+    ],
+    "cliCommand": "npx uiman add input-group",
+    "demoName": "InputGroupDemo",
+    "sourceFile": "input-group.tsx",
+    "demoFile": "input-group-demo.tsx",
+    "usageFile": "input-group-demo.tsx"
+  },
+  "input-otp": {
+    "name": "input-otp",
+    "title": "Input OTP",
+    "description": "Accessible one-time password input with individual character slots, separators, and paste support.",
+    "category": "Form",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "lucide-react"
+    ],
+    "cliCommand": "npx uiman add input-otp",
+    "demoName": "InputOTPDemo",
+    "sourceFile": "input-otp.tsx",
+    "demoFile": "input-otp-demo.tsx",
+    "usageFile": "input-otp-demo.tsx"
+  },
+  "item": {
+    "name": "item",
+    "title": "Item",
+    "description": "Versatile list and row item primitive with media, title, description, and action slots.",
+    "category": "Data Display",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "class-variance-authority"
+    ],
+    "cliCommand": "npx uiman add item",
+    "demoName": "ItemDemo",
+    "sourceFile": "item.tsx",
+    "demoFile": "item-demo.tsx",
+    "usageFile": "item-demo.tsx"
+  },
+  "kbd": {
+    "name": "kbd",
+    "title": "Kbd",
+    "description": "Displays keyboard shortcuts and keycap combinations inline.",
+    "category": "Data Display",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "cliCommand": "npx uiman add kbd",
+    "demoName": "KbdDemo",
+    "sourceFile": "kbd.tsx",
+    "demoFile": "kbd-demo.tsx",
+    "usageFile": "kbd-demo.tsx"
+  },
+  "label": {
+    "name": "label",
+    "title": "Label",
+    "description": "Renders an accessible label associated with form controls.",
+    "category": "Form",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "cliCommand": "npx uiman add label",
+    "demoName": "LabelDemo",
+    "sourceFile": "label.tsx",
+    "demoFile": "label-demo.tsx",
+    "usageFile": "label-demo.tsx"
+  },
+  "marker": {
+    "name": "marker",
+    "title": "Marker",
+    "description": "Displays status markers, pulsing indicators, and interactive map or canvas pins.",
+    "category": "Data Display",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "class-variance-authority"
+    ],
+    "cliCommand": "npx uiman add marker",
+    "demoName": "MarkerDemo",
+    "sourceFile": "marker.tsx",
+    "demoFile": "marker-demo.tsx",
+    "usageFile": "marker-demo.tsx"
+  },
+  "menubar": {
+    "name": "menubar",
+    "title": "Menubar",
+    "description": "A visually persistent desktop-style menu bar with nested submenus, checkboxes, and radio groups.",
+    "category": "Navigation",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "lucide-react"
+    ],
+    "cliCommand": "npx uiman add menubar",
+    "demoName": "MenubarDemo",
+    "sourceFile": "menubar.tsx",
+    "demoFile": "menubar-demo.tsx",
+    "usageFile": "menubar-demo.tsx"
+  },
+  "message": {
+    "name": "message",
+    "title": "Message",
+    "description": "Composable chat and AI message row with avatar, content bubble, actions, and timestamp.",
+    "category": "Data Display",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "class-variance-authority"
+    ],
+    "cliCommand": "npx uiman add message",
+    "demoName": "MessageDemo",
+    "sourceFile": "message.tsx",
+    "demoFile": "message-demo.tsx",
+    "usageFile": "message-demo.tsx"
+  },
+  "message-scroller": {
+    "name": "message-scroller",
+    "title": "Message Scroller",
+    "description": "Auto-scrolling message feed container with a floating jump-to-bottom button.",
+    "category": "Layout",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "lucide-react"
+    ],
+    "cliCommand": "npx uiman add message-scroller",
+    "demoName": "MessageScrollerDemo",
+    "sourceFile": "message-scroller.tsx",
+    "demoFile": "message-scroller-demo.tsx",
+    "usageFile": "message-scroller-demo.tsx"
+  },
+  "native-select": {
+    "name": "native-select",
+    "title": "Native Select",
+    "description": "A styled native HTML select element with option groups and custom chevron indicator.",
+    "category": "Form",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "lucide-react"
+    ],
+    "cliCommand": "npx uiman add native-select",
+    "demoName": "NativeSelectDemo",
+    "sourceFile": "native-select.tsx",
+    "demoFile": "native-select-demo.tsx",
+    "usageFile": "native-select-demo.tsx"
+  },
+  "navigation-menu": {
+    "name": "navigation-menu",
+    "title": "Navigation Menu",
+    "description": "A collection of links and dropdown panels for primary website navigation.",
+    "category": "Navigation",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "lucide-react"
+    ],
+    "cliCommand": "npx uiman add navigation-menu",
+    "demoName": "NavigationMenuDemo",
+    "sourceFile": "navigation-menu.tsx",
+    "demoFile": "navigation-menu-demo.tsx",
+    "usageFile": "navigation-menu-demo.tsx"
+  },
+  "pagination": {
+    "name": "pagination",
+    "title": "Pagination",
+    "description": "Pagination with page navigation, active page state, and previous/next controls.",
+    "category": "Navigation",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "lucide-react"
+    ],
+    "cliCommand": "npx uiman add pagination",
+    "demoName": "PaginationDemo",
+    "sourceFile": "pagination.tsx",
+    "demoFile": "pagination-demo.tsx",
+    "usageFile": "pagination-demo.tsx"
+  },
+  "popover": {
+    "name": "popover",
+    "title": "Popover",
+    "description": "Displays rich floating content in a portal anchored to a trigger element.",
+    "category": "Overlay",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "cliCommand": "npx uiman add popover",
+    "demoName": "PopoverDemo",
+    "sourceFile": "popover.tsx",
+    "demoFile": "popover-demo.tsx",
+    "usageFile": "popover-demo.tsx"
+  },
+  "progress": {
+    "name": "progress",
+    "title": "Progress",
+    "description": "Displays an indicator showing the completion progress of a task.",
+    "category": "Data Display",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "cliCommand": "npx uiman add progress",
+    "demoName": "ProgressDemo",
+    "sourceFile": "progress.tsx",
+    "demoFile": "progress-demo.tsx",
+    "usageFile": "progress-demo.tsx"
+  },
+  "questionnaire": {
+    "name": "questionnaire",
+    "title": "Questionnaire",
+    "description": "Interactive multi-step questionnaire with progress tracking and selectable option cards.",
+    "category": "Form",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "lucide-react"
+    ],
+    "cliCommand": "npx uiman add questionnaire",
+    "demoName": "QuestionnaireDemo",
+    "sourceFile": "questionnaire.tsx",
+    "demoFile": "questionnaire-demo.tsx",
+    "usageFile": "questionnaire-demo.tsx"
+  },
+  "radio-group": {
+    "name": "radio-group",
+    "title": "Radio Group",
+    "description": "A set of checkable radio buttons where only one option can be selected at a time.",
+    "category": "Form",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "lucide-react"
+    ],
+    "cliCommand": "npx uiman add radio-group",
+    "demoName": "RadioGroupDemo",
+    "sourceFile": "radio-group.tsx",
+    "demoFile": "radio-group-demo.tsx",
+    "usageFile": "radio-group-demo.tsx"
+  },
+  "resizable": {
+    "name": "resizable",
+    "title": "Resizable",
+    "description": "Accessible resizable split-pane groups and draggable handles for horizontal or vertical layouts.",
+    "category": "Layout",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "lucide-react"
+    ],
+    "cliCommand": "npx uiman add resizable",
+    "demoName": "ResizableDemo",
+    "sourceFile": "resizable.tsx",
+    "demoFile": "resizable-demo.tsx",
+    "usageFile": "resizable-demo.tsx"
+  },
+  "scroll-area": {
+    "name": "scroll-area",
+    "title": "Scroll Area",
+    "description": "Augments native scroll functionality for custom, cross-browser styling.",
+    "category": "Layout",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "cliCommand": "npx uiman add scroll-area",
+    "demoName": "ScrollAreaDemo",
+    "sourceFile": "scroll-area.tsx",
+    "demoFile": "scroll-area-demo.tsx",
+    "usageFile": "scroll-area-demo.tsx"
+  },
+  "select": {
+    "name": "select",
+    "title": "Select",
+    "description": "Displays a list of options for the user to pick from, triggered by a button.",
+    "category": "Form",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "lucide-react"
+    ],
+    "cliCommand": "npx uiman add select",
+    "demoName": "SelectDemo",
+    "sourceFile": "select.tsx",
+    "demoFile": "select-demo.tsx",
+    "usageFile": "select-demo.tsx"
+  },
+  "separator": {
+    "name": "separator",
+    "title": "Separator",
+    "description": "Visually or semantically separates content horizontally or vertically.",
+    "category": "Layout",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "cliCommand": "npx uiman add separator",
+    "demoName": "SeparatorDemo",
+    "sourceFile": "separator.tsx",
+    "demoFile": "separator-demo.tsx",
+    "usageFile": "separator-demo.tsx"
+  },
+  "sheet": {
+    "name": "sheet",
+    "title": "Sheet",
+    "description": "Extends the Dialog pattern to display content that complements the main screen from any edge.",
+    "category": "Overlay",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "lucide-react"
+    ],
+    "cliCommand": "npx uiman add sheet",
+    "demoName": "SheetDemo",
+    "sourceFile": "sheet.tsx",
+    "demoFile": "sheet-demo.tsx",
+    "usageFile": "sheet-demo.tsx"
+  },
+  "sidebar": {
+    "name": "sidebar",
+    "title": "Sidebar",
+    "description": "A composable, collapsible, and themeable sidebar navigation layout.",
+    "category": "Navigation",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "lucide-react"
+    ],
+    "cliCommand": "npx uiman add sidebar",
+    "demoName": "SidebarDemo",
+    "sourceFile": "sidebar.tsx",
+    "demoFile": "sidebar-demo.tsx",
+    "usageFile": "sidebar-demo.tsx"
+  },
+  "skeleton": {
+    "name": "skeleton",
+    "title": "Skeleton",
+    "description": "Use to show a placeholder while content is loading.",
+    "category": "Data Display",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "cliCommand": "npx uiman add skeleton",
+    "demoName": "SkeletonDemo",
+    "sourceFile": "skeleton.tsx",
+    "demoFile": "skeleton-demo.tsx",
+    "usageFile": "skeleton-demo.tsx"
+  },
+  "slider": {
+    "name": "slider",
+    "title": "Slider",
+    "description": "An input where the user selects a value from within a given range.",
+    "category": "Form",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "cliCommand": "npx uiman add slider",
+    "demoName": "SliderDemo",
+    "sourceFile": "slider.tsx",
+    "demoFile": "slider-demo.tsx",
+    "usageFile": "slider-demo.tsx"
+  },
+  "spinner": {
+    "name": "spinner",
+    "title": "Spinner",
+    "description": "Displays an animated loading spinner indicator with multiple sizes.",
+    "category": "Data Display",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "class-variance-authority",
+      "lucide-react"
+    ],
+    "cliCommand": "npx uiman add spinner",
+    "demoName": "SpinnerDemo",
+    "sourceFile": "spinner.tsx",
+    "demoFile": "spinner-demo.tsx",
+    "usageFile": "spinner-demo.tsx"
+  },
+  "switch": {
+    "name": "switch",
+    "title": "Switch",
+    "description": "A control that allows the user to toggle between checked and not checked.",
+    "category": "Form",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "cliCommand": "npx uiman add switch",
+    "demoName": "SwitchDemo",
+    "sourceFile": "switch.tsx",
+    "demoFile": "switch-demo.tsx",
+    "usageFile": "switch-demo.tsx"
   }
 }
