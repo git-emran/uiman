@@ -818,5 +818,145 @@
     "sourceFile": "switch.tsx",
     "demoFile": "switch-demo.tsx",
     "usageFile": "switch-demo.tsx"
+  },
+  "table": {
+    "name": "table",
+    "title": "Table",
+    "description": "A responsive table component for structured tabular data with header, body, footer, and caption.",
+    "category": "Data Display",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "cliCommand": "npx uiman add table",
+    "demoName": "TableDemo",
+    "sourceFile": "table.tsx",
+    "demoFile": "table-demo.tsx",
+    "usageFile": "table-demo.tsx"
+  },
+  "tabs": {
+    "name": "tabs",
+    "title": "Tabs",
+    "description": "A set of layered sections of content, known as tab panels, displayed one at a time.",
+    "category": "Navigation",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "cliCommand": "npx uiman add tabs",
+    "demoName": "TabsDemo",
+    "sourceFile": "tabs.tsx",
+    "demoFile": "tabs-demo.tsx",
+    "usageFile": "tabs-demo.tsx"
+  },
+  "textarea": {
+    "name": "textarea",
+    "title": "Textarea",
+    "description": "Displays a form textarea control with consistent focus and validation states.",
+    "category": "Form",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "cliCommand": "npx uiman add textarea",
+    "demoName": "TextareaDemo",
+    "sourceFile": "textarea.tsx",
+    "demoFile": "textarea-demo.tsx",
+    "usageFile": "textarea-demo.tsx"
+  },
+  "toast": {
+    "name": "toast",
+    "title": "Toast",
+    "description": "A succinct message notification system with semantic variants and auto-dismiss.",
+    "category": "Overlay",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "class-variance-authority",
+      "lucide-react"
+    ],
+    "cliCommand": "npx uiman add toast",
+    "demoName": "ToastDemo",
+    "sourceFile": "toast.tsx",
+    "demoFile": "toast-demo.tsx",
+    "usageFile": "toast-demo.tsx"
+  },
+  "toggle": {
+    "name": "toggle",
+    "title": "Toggle",
+    "description": "A two-state button that can be either on or off.",
+    "category": "Form",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "class-variance-authority"
+    ],
+    "cliCommand": "npx uiman add toggle",
+    "demoName": "ToggleDemo",
+    "sourceFile": "toggle.tsx",
+    "demoFile": "toggle-demo.tsx",
+    "usageFile": "toggle-demo.tsx"
+  },
+  "toggle-group": {
+    "name": "toggle-group",
+    "title": "Toggle Group",
+    "description": "A set of two-state buttons that can be toggled on or off singly or together.",
+    "category": "Form",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "class-variance-authority"
+    ],
+    "cliCommand": "npx uiman add toggle-group",
+    "demoName": "ToggleGroupDemo",
+    "sourceFile": "toggle-group.tsx",
+    "demoFile": "toggle-group-demo.tsx",
+    "usageFile": "toggle-group-demo.tsx"
+  },
+  "tooltip": {
+    "name": "tooltip",
+    "title": "Tooltip",
+    "description": "A popup that displays information related to an element when focused or hovered.",
+    "category": "Overlay",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "cliCommand": "npx uiman add tooltip",
+    "demoName": "TooltipDemo",
+    "sourceFile": "tooltip.tsx",
+    "demoFile": "tooltip-demo.tsx",
+    "usageFile": "tooltip-demo.tsx"
+  },
+  "trace": {
+    "name": "trace",
+    "title": "Trace",
+    "description": "Collapsible execution and reasoning trace viewer with step statuses and durations.",
+    "category": "Data Display",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge",
+      "lucide-react"
+    ],
+    "cliCommand": "npx uiman add trace",
+    "demoName": "TraceDemo",
+    "sourceFile": "trace.tsx",
+    "demoFile": "trace-demo.tsx",
+    "usageFile": "trace-demo.tsx"
+  },
+  "typography": {
+    "name": "typography",
+    "title": "Typography",
+    "description": "Semantic heading, paragraph, blockquote, list, and inline code typographic primitives.",
+    "category": "Data Display",
+    "dependencies": [
+      "clsx",
+      "tailwind-merge"
+    ],
+    "cliCommand": "npx uiman add typography",
+    "demoName": "TypographyDemo",
+    "sourceFile": "typography.tsx",
+    "demoFile": "typography-demo.tsx",
+    "usageFile": "typography-demo.tsx"
   }
 }
